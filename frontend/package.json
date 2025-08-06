@@ -1,0 +1,11 @@
+{
+  "name": "review-dashboard",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "webpack serve --open"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "axios": "^1.4.0"
+  }
+}
